@@ -3,7 +3,7 @@ module github.com/dechristopher/plausible-tracking-pixel
 go 1.23.0
 
 require (
-	github.com/gofiber/fiber/v2 v2.52.5
+	github.com/gofiber/fiber/v2 v2.52.9
 	github.com/joho/godotenv v1.5.1
 )
 
